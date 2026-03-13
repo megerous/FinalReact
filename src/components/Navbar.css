@@ -1,0 +1,123 @@
+/* ===== NAVBAR.css ===== */
+.navbar {
+  width: 100%;
+  background: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* меню слева, кнопка + язык справа */
+  flex-wrap: wrap;
+}
+
+/* Меню навигации */
+.nav-menu {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Ссылки */
+.nav-link {
+  text-decoration: none;
+  color: blue;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: darkblue;
+}
+
+.nav-link.active {
+  color: green;
+  font-weight: 700;
+}
+
+/* Контейнер справа: языки + кнопка login */
+.lang-login-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap; /* чтобы не переносилось на новую строку */
+}
+
+/* Переключатель языка */
+.lang-switch {
+  display: flex;
+  gap: 8px;
+}
+
+/* Кнопка Login */
+.login-btn {
+  padding: 6px 14px;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background-color: #5055d8;
+}
+
+/* Переключатель языка */
+.lang-switch {
+  display: flex;
+  gap: 8px;
+}
+
+/* Обычная кнопка */
+.lang-btn {
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid #646cff;
+  color: #646cff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover эффект */
+.lang-btn:hover {
+  background-color: #646cff;
+  color: white;
+}
+
+/* Активная кнопка */
+.lang-btn.active-lang {
+  background-color: #646cff; /* яркий фон */
+  color: white; /* текст белый */
+  border-color: #646cff;
+  font-weight: 700;
+  box-shadow: 0 0 6px rgba(100, 108, 255, 0.6); /* дополнительный визуальный эффект */
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .lang-login-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+}
